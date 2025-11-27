@@ -1,11 +1,7 @@
 Descriere:
-    Aplicația are în vedere păstrarea datelor cu privire la stocul unui magazin de muzică, pentru a gestiona eficient aprovizionarea magazinului cu produsele necesare. Această aplicație ia în vedere un magazin de muzică ce vinde atât instrumente muzicale cât și albume muzicale. În cazul instrumentelor muzicale se vor păstra informații despre: denumirea instrumentului, tipul de instrument (de suflat, de percuție, cu coarde, cu clape), brandul instrumentului, materialul din care este confecționat  (lemn, plastic, alamă, argint, aur), culoarea și prețul. În ce privește albumele muzicale va oferi informații despre: numele albumului, genul muzical (rock, pop, jazz, muzică clasică, muzică instrumentală, muzică vocală), numele artistului, prețul.
+Aplicația permite administrarea eficientă a stocului pentru un magazin de muzică, realizată folosind Spring Boot, RESTful API și baza de date H2. Aceasta permite gestionarea produselor vândute de magazin, care includ instrumente muzicale și albume muzicale. Aplicația oferă endpoint-uri pentru operații CRUD (create, read, update, delete) asupra acestor produse.
 
+Pentru instrumentele muzicale sunt stocate informații precum: denumirea instrumentului, tipul de instrument (ex.: coarde, percuție, suflat), brand, material, culoare și preț.
+Pentru albume sunt stocate: numele albumului, numele artistului, genul muzical, formatul (CD/VINIL) și prețul.
 
-Obiective:
-
-1.	Gestionarea eficientă a stocului. Posibilitatea de a adăuga, șterge și actualiza informații referitoare la un anumit produs. Acest aspect ajută vânzătorul să poată oferi informații cât mai utile și corecte cumpărătorului.
-
-2.	Îmbunătățirea experienței de căutare și filtrare a produselor.  Oferirea posibilității de a căuta rapid produse dintr-o anumită categorie (instrument muzical, album muzical).  Oferirea posibilității unei căutări avansate (după numele artistului, brandul instrumentului, genul de muzică, tipul de instrument).
-
-3.	Vizualizarea unor detalii avansate. Oferirea de informații complete pentru fiecare produs. Acest aspect ajută clienții să decidă dacă un anumit instrument sau album muzical li se potrivește sau respecta anumite criterii dorite de ei.
+Aplicația utilizează H2 Database în memorie, astfel datele pot fi vizualizate și administrate în interfața web a consolei H2. Interacțiunea cu aplicația se realizează printr-un REST API, ceea ce permite testarea operațiilor fie prin H2 Console, fie prin comenzi curl în Command Prompt.
